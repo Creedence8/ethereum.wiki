@@ -1,7 +1,7 @@
 geth --dev console
 geth --dev --rpc --rpcaddr "0.0.0.0" --rpcapi "admin,debug,miner,shh,txpool,personal,eth,net,web3" console
 mist.exe --rpc http://localhost:8545
->> personal.newAccount("123") // Создаем новый аккаунт с паролем "123"
+`> personal.newAccount("123") // Создаем новый аккаунт с паролем "123"
 "0x07ae7ebb7b9c65b51519fc6561b8a78ad921ed13" // Его адрес
 > eth.accounts // Смотрим список аккаунтов
 ["0x07ae7ebb7b9c65b51519fc6561b8a78ad921ed13"]
@@ -25,4 +25,4 @@ I1005 09:25:46.442440 miner/worker.go:539] commit new work on block 34 with 0 tx
 > miner.stop()
 true
 > eth.getBalance(eth.coinbase) // Проверим баланс
-15000000000000000000 
+15000000000000000000`
